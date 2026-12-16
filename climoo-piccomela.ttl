@@ -7,26 +7,26 @@
 @base <https://w3id.org/climoo/climoo-piccomela#> .
 
 <https://w3id.org/climoo/climoo-piccomela> rdf:type owl:Ontology ;
-                                                owl:versionIRI :piccomela-v1.0.0 ;
-                                                owl:imports <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/cco-imports.ttl> ,
-                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/chebi-imports.ttl> ,
-                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/cob-envo-pco-ncbitaxon-imports.ttl> ,
-                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/foodon-ncbitaxon-uberon-pato-cob-po-imports.ttl> ,
-                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/iao-imports.ttl> ,
-                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/pato-imports.ttl> ,
-                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/sumso-imports.ttl> ,
-                                                            <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/transformon-imports.ttl> ,
-                                                            <https://w3id.org/climoo/climoo-picco#picco-v1.0.0> ;
-                                                <http://purl.org/dc/terms/contributor> "Ludger Jansen; Giorgio A. Ubbiali" ;
-                                                <http://purl.org/dc/terms/creator> "Giorgio A. Ubbiali" ;
-                                                <http://purl.org/dc/terms/description> "ClimOO Ontology is a reference ontology, modeling plastics, (micro-)plastic pollution, climate change, and their interrelation, with a primary focus on agricultural systems. The ClimOO Ontology is structured in a suite of nested ontological modules. The PICCOmela module applies the Plastics Interconnecting with Climate Change Ontology (PICCO) module to agriculture systems, especially to apple production. The main use case of reference is the local agricultural production of apple in South Tyrol (Italy)."@en ;
-                                                <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/" ;
-                                                <http://purl.org/dc/terms/title> "ClimOO Ontology - PICCOmela module"@en ;
-                                                owl:versionInfo "2026-07-16"@en ,
-                                                                "V1.0.0."@en ;
-                                                <http://www.w3.org/2004/02/skos/core#note> """Repository: https://w3id.org/climoo/repo
+                                            owl:versionIRI :piccomela-v1.0.0 ;
+                                            owl:imports <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/cco-imports.ttl> ,
+                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/chebi-imports.ttl> ,
+                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/cob-envo-pco-ncbitaxon-imports.ttl> ,
+                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/foodon-ncbitaxon-uberon-pato-cob-po-imports.ttl> ,
+                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/iao-imports.ttl> ,
+                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/pato-imports.ttl> ,
+                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/sumso-imports.ttl> ,
+                                                        <https://raw.githubusercontent.com/ClimOO/ClimOO-Ontology/refs/heads/main/ClimOO%20material/src/ontology/piccomela%20imports/transformon-imports.ttl> ,
+                                                        <https://w3id.org/climoo/climoo-picco#picco-v1.0.0> ;
+                                            <http://purl.org/dc/terms/contributor> "Ludger Jansen; Giorgio A. Ubbiali" ;
+                                            <http://purl.org/dc/terms/creator> "Giorgio A. Ubbiali" ;
+                                            <http://purl.org/dc/terms/description> "ClimOO Ontology is a reference ontology, modeling plastics, (micro-)plastic pollution, climate change, and their interrelation, with a primary focus on agricultural systems. The ClimOO Ontology is structured in a suite of nested ontological modules. The PICCOmela module applies the Plastics Interconnecting with Climate Change Ontology (PICCO) module to agriculture systems, especially to apple production. The main use case of reference is the local agricultural production of apple in South Tyrol (Italy)."@en ;
+                                            <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/" ;
+                                            <http://purl.org/dc/terms/title> "ClimOO Ontology - PICCOmela module"@en ;
+                                            owl:versionInfo "2026-07-16"@en ,
+                                                            "V1.0.0."@en ;
+                                            <http://www.w3.org/2004/02/skos/core#note> """Repository: https://w3id.org/climoo/repo
 Documentation webpage: https://w3id.org/climoo/docs"""@en ,
-                                                                                           "The most recent version of this file is available on GitHub at the following link: https://w3id.org/climoo/climoo-piccomela."@en .
+                                                                                       "The most recent version of this file is available on GitHub at the following link: https://w3id.org/climoo/climoo-piccomela."@en .
 
 #################################################################
 #    Object Properties
@@ -303,332 +303,6 @@ _:genid46 rdf:type owl:Class ;
    owl:annotatedTarget _:genid46 ;
    rdfs:comment """ClimOO Ontology comment:
 We mapped SSN/SOSA and BFO classes in compliance with the SSN/SOSA-BFO alignment, which can be found at the following link: https://github.com/BFO-Mappings/SSN-to-BFO"""@en
- ] .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000617
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000617> rdf:type owl:Class ;
-                                                          rdfs:subClassOf :ClimOO_0000475 ,
-                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000374> ;
-                                                          rdfs:label "bio-based agriplastic object"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A synthetic agriplastic object that is primarily made of bio-based material polymer-based material."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000618
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000618> rdf:type owl:Class ;
-                                                          rdfs:subClassOf :ClimOO_0000529 ,
-                                                                          [ rdf:type owl:Restriction ;
-                                                                            owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
-                                                                            owl:someValuesFrom :ClimOO_0000557
-                                                                          ] ;
-                                                          rdfs:label "apple tree binding process in orchard with agriplastic binding objects"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "An apple tree binding process in orchard in which agriplastic training bands are employed to guide apple tree growth in an orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000619
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000619> rdf:type owl:Class ;
-                                                          rdfs:subClassOf :ClimOO_0000491 ,
-                                                                          [ rdf:type owl:Restriction ;
-                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                            owl:someValuesFrom <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000620>
-                                                                          ] ,
-                                                                          [ rdf:type owl:Restriction ;
-                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                            owl:someValuesFrom :ClimOO_0000394
-                                                                          ] ;
-                                                          rdfs:label "portion of apple orchard soil"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A portion of agricultural soil that is part of or originates from the soil layer of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000620
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000620> rdf:type owl:Class ;
-                                                          rdfs:subClassOf :ClimOO_0000490 ,
-                                                                          [ rdf:type owl:Restriction ;
-                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                            owl:someValuesFrom :ClimOO_0000394
-                                                                          ] ,
-                                                                          [ rdf:type owl:Restriction ;
-                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                            owl:someValuesFrom :ClimOO_0000516
-                                                                          ] ,
-                                                                          [ rdf:type owl:Restriction ;
-                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
-                                                                            owl:someValuesFrom <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000619>
-                                                                          ] ;
-                                                          rdfs:label "apple orchard soil layer"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A soil layer that is the uppermost layer of an apple orchard field and is made of a portion of apple orchard soil."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000621
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000621> rdf:type owl:Class ;
-                                                          rdfs:subClassOf :ClimOO_0000521 ,
-                                                                          [ owl:intersectionOf ( :ClimOO_0000513
-                                                                                                 [ rdf:type owl:Restriction ;
-                                                                                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
-                                                                                                   owl:someValuesFrom :ClimOO_0000394
-                                                                                                 ]
-                                                                                               ) ;
-                                                                            rdf:type owl:Class
-                                                                          ] ,
-                                                                          [ rdf:type owl:Restriction ;
-                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
-                                                                            owl:someValuesFrom [ rdf:type owl:Class ;
-                                                                                                 owl:unionOf ( :ClimOO_0000390
-                                                                                                               :ClimOO_0000391
-                                                                                                               :ClimOO_0000392
-                                                                                                             )
-                                                                                               ]
-                                                                          ] ;
-                                                          rdfs:label "apple packaging in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "An apple packaging process that occurs in an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000622
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000622> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/FOODON_00002473>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://purl.obolibrary.org/obo/FOODON_00002473> ,
-                                                                          [ rdf:type owl:Class ;
-                                                                            owl:unionOf ( [ rdf:type owl:Class ;
-                                                                                            owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
-                                                                                                          <https://www.w3id.org/sco#SCO_0000006>
-                                                                                                        )
-                                                                                          ]
-                                                                                          [ rdf:type owl:Restriction ;
-                                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                            owl:someValuesFrom [ rdf:type owl:Class ;
-                                                                                                                 owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
-                                                                                                                               <https://www.w3id.org/sco#SCO_0000006>
-                                                                                                                             )
-                                                                                                               ]
-                                                                                          ]
-                                                                                        )
-                                                                          ] ;
-                                                          rdfs:label "apple in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#comment> "We introduced this class for restricting the focus to apples that are produced and managed in an apple orchard of interest. Users can create specific subclasses corresponding to each FoodOn class as needed."@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "An apple that is part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000623
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000623> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/FOODON_03411245>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://purl.obolibrary.org/obo/FOODON_03411245> ,
-                                                                          [ rdf:type owl:Class ;
-                                                                            owl:unionOf ( [ rdf:type owl:Class ;
-                                                                                            owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
-                                                                                                          <https://www.w3id.org/sco#SCO_0000006>
-                                                                                                        )
-                                                                                          ]
-                                                                                          [ rdf:type owl:Restriction ;
-                                                                                            owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                            owl:someValuesFrom [ rdf:type owl:Class ;
-                                                                                                                 owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
-                                                                                                                               <https://www.w3id.org/sco#SCO_0000006>
-                                                                                                                             )
-                                                                                                               ]
-                                                                                          ]
-                                                                                        )
-                                                                          ] ;
-                                                          rdfs:label "apple tree in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#comment> "We introduced this class for restricting the focus to apple trees that are part of an apple orchard of interest. Users can create specific subclasses corresponding to each FoodOn class as needed. We follow FoodOn representation, restricting the coverage to Malus domestica and pumila. Users can create additional classes following the NCBITaxon hierarchy. See http://purl.obolibrary.org/obo/NCBITaxon_3749 and subclasses."@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A Malus that is part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000624
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000624> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b> ,
-                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
-                                                          rdfs:label "plant fiber in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#comment> "We only specified the general “fiber” class for apple orchards. User can add correspoding subclasses needed."@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A plant fiber part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000625
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000625> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_6FT7zk>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_6FT7zk> ,
-                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
-                                                          rdfs:label "portion of wool in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A portion of wool that is part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000626
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000626> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_kxgJAL>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_kxgJAL> ,
-                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
-                                                          rdfs:label "portion of wood in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A portion of wood that is part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000627
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000627> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_swW1FC>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_swW1FC> ,
-                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
-                                                          rdfs:label "portion of paper in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A portion of paper that is part of an apple orchard."@en .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000628
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000628> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_X9d8JM>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_X9d8JM> ,
-                                                                          <https://w3id.org/climoo/climoo-plastico#ClimOO_0000244> ;
-                                                          rdfs:label "portion of metal in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A portion of metal that is part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000629
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000629> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_aoSFxt>
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_aoSFxt> ,
-                                                                          <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000628> ;
-                                                          rdfs:label "portion of aluminium in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A portion of aluminium that is part of an apple orchard."@en .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000630
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000630> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000572
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf :ClimOO_0000572 ;
-                                                          rdfs:comment "We only specified the general “agriplastic product” class for apple orchards. Additional classes can be included as needed."@en ;
-                                                          rdfs:label "agriplastic product in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "An agriplastic product that is part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000631
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000631> rdf:type owl:Class ;
-                                                          owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000601
-                                                                                                     [ rdf:type owl:Restriction ;
-                                                                                                       owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
-                                                                                                       owl:someValuesFrom :ClimOO_0000394
-                                                                                                     ]
-                                                                                                   ) ;
-                                                                                rdf:type owl:Class
-                                                                              ] ;
-                                                          rdfs:subClassOf :ClimOO_0000601 ;
-                                                          rdfs:label "metallic object in apple orchard"@en ;
-                                                          <http://www.w3.org/2004/02/skos/core#definition> "A metallic object that is part of an apple orchard."@en ;
-                                                          <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000632
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000632> rdf:type owl:Class ;
-                                                          rdfs:label "aluminium object in apple orchard"@en .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000633
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000633> rdf:type owl:Class ;
-                                                          rdfs:label "cotton object in apple orchard"@en .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000634
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000634> rdf:type owl:Class ;
-                                                          rdfs:label "paper object in apple orchard"@en .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000635
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000635> rdf:type owl:Class ;
-                                                          rdfs:label "fiber object in apple orchard"@en .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000636
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000636> rdf:type owl:Class ;
-                                                          rdfs:label "packaging object in apple orchard"@en .
-
-
-###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000637
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000637> rdf:type owl:Class ;
-                                                          rdfs:label "apple packaging object in apple orchard"@en .
-
-
-###  https://w3id.org/iadopt/ont/Entity
-<https://w3id.org/iadopt/ont/Entity> rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000001> .
-
-[ rdf:type owl:Axiom ;
-   owl:annotatedSource <https://w3id.org/iadopt/ont/Entity> ;
-   owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget <http://purl.obolibrary.org/obo/BFO_0000001> ;
-   rdfs:comment """ClimOO Ontology comment:
-I-ADOPT defines the class “entity” as “an object or process that has a role in an observation,” while BFO defines this class as “anything that exists or has existed or will exist.” I-ADOPT class presents a narrower coverage compared to the BFO class, resulting in mapping the first as a subclass of the other. We established this mapping after discussion with and approval from a TransformON designer and curator.
-https://github.com/bfo-ontology/BFO-2020
-https://i-adopt.github.io/ontology/index.html#/Entity"""@en
  ] .
 
 
@@ -1071,7 +745,7 @@ FAO. 2021. Assessment of agricultural plastics and their sustainability. A call 
                                                      ) ;
                                   rdf:type owl:Class
                                 ] ,
-                                _:genid267 ;
+                                _:genid191 ;
                 rdfs:comment "We currently focus our system of analysis on activities up to harvesting activities in the agricultural supply chains."@en ,
                              """We included the SuMSO food system classes to provide users with an initial reference backbone hierarchy in case they need to model the relation between agricultural and food systems. 
 
@@ -1082,14 +756,14 @@ The agricultural system class may be considered a potential subclass of the SuMS
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://purl.obolibrary.org/obo/ENVO_0000007; http://purl.obolibrary.org/obo/ENVO_01001246" ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
 
-_:genid267 rdf:type owl:Restriction ;
+_:genid191 rdf:type owl:Restriction ;
             owl:onProperty :ClimOO_0000366 ;
             owl:someValuesFrom <https://w3id.org/climoo/climoo-sdc2#ClimOO_0000298> .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource :ClimOO_0000364 ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid267 ;
+   owl:annotatedTarget _:genid191 ;
    rdfs:comment "We envision implementations to characterize the relations between these systems  with respect to components, interactions, boundaries, development, and history."@en
  ] .
 
@@ -2006,8 +1680,8 @@ _:genid267 rdf:type owl:Restriction ;
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000470
 :ClimOO_0000470 rdf:type owl:Class ;
-                rdfs:subClassOf <https://w3id.org/climoo/climoo-plastico#ClimOO_0000615> ,
-                                :ClimOO_0000469 ;
+                rdfs:subClassOf :ClimOO_0000469 ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000615> ;
                 rdfs:label "compostable agriplastic object"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A biodegradable agriplastic object that is primarily made of compostable polymer-based material."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
@@ -2476,11 +2150,11 @@ _:genid267 rdf:type owl:Restriction ;
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
-                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000619>
+                                  owl:someValuesFrom :ClimOO_0000619
                                 ] ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
-                                  owl:someValuesFrom <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000620>
+                                  owl:someValuesFrom :ClimOO_0000620
                                 ] ;
                 rdfs:label "apple orchard field"@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An agricultural field that is part of an apple orchard."@en ;
@@ -3075,7 +2749,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <http://www.w3.org/2004/02/skos/core#comment> "This class specifically refers to parameters set by and for LRC. Implementations may generalize these classes as needed."@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "An agriplastic product price that has been normalized for comparison purposes by the Laimburg Research Centre (LRC)."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> ;
-                <https://www.w3id.org/sco#SCO_0000039> <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000609> .
+                <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000609 .
 
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000576
@@ -3105,7 +2779,7 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <http://www.w3.org/2004/02/skos/core#comment> "This class and subclasses specifically refer to parameters set by and for LRC. Implementations may generalize these classes as needed."@en ;
                 <http://www.w3.org/2004/02/skos/core#definition> "A descriptive information content entity that describes the time interval within which an agriplastic product can be employed in its typical intended applications before being damaged or deteriorating. It is concretized by the material composition of the agriplastic product."@en ;
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> ;
-                <https://www.w3id.org/sco#SCO_0000039> <https://w3id.org/climoo/climoo-piccomela#ClimOO_0000609> .
+                <https://www.w3id.org/sco#SCO_0000039> :ClimOO_0000609 .
 
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000579
@@ -3452,6 +3126,384 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
                 <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> "http://www.eionet.europa.eu/gemet/concept/1827" .
 
 
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000617
+:ClimOO_0000617 rdf:type owl:Class ;
+                rdfs:subClassOf :ClimOO_0000475 ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000374> ;
+                rdfs:label "bio-based agriplastic object"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A synthetic agriplastic object that is primarily made of bio-based material polymer-based material."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000618
+:ClimOO_0000618 rdf:type owl:Class ;
+                rdfs:subClassOf :ClimOO_0000529 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/RO_0000057> ;
+                                  owl:someValuesFrom :ClimOO_0000557
+                                ] ;
+                rdfs:label "apple tree binding process in orchard with agriplastic binding objects"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "An apple tree binding process in orchard in which agriplastic training bands are employed to guide apple tree growth in an orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000619
+:ClimOO_0000619 rdf:type owl:Class ;
+                rdfs:subClassOf :ClimOO_0000491 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                  owl:someValuesFrom :ClimOO_0000394
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                  owl:someValuesFrom :ClimOO_0000620
+                                ] ;
+                rdfs:label "portion of apple orchard soil"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A portion of agricultural soil that is part of or originates from the soil layer of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000620
+:ClimOO_0000620 rdf:type owl:Class ;
+                rdfs:subClassOf :ClimOO_0000490 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                  owl:someValuesFrom :ClimOO_0000394
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                  owl:someValuesFrom :ClimOO_0000516
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000178> ;
+                                  owl:someValuesFrom :ClimOO_0000619
+                                ] ;
+                rdfs:label "apple orchard soil layer"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A soil layer that is the uppermost layer of an apple orchard field and is made of a portion of apple orchard soil."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000621
+:ClimOO_0000621 rdf:type owl:Class ;
+                rdfs:subClassOf :ClimOO_0000521 ,
+                                [ owl:intersectionOf ( :ClimOO_0000513
+                                                       [ rdf:type owl:Restriction ;
+                                                         owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000066> ;
+                                                         owl:someValuesFrom :ClimOO_0000394
+                                                       ]
+                                                     ) ;
+                                  rdf:type owl:Class
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000117> ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( :ClimOO_0000390
+                                                                     :ClimOO_0000391
+                                                                     :ClimOO_0000392
+                                                                   )
+                                                     ]
+                                ] ;
+                rdfs:label "apple packaging in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "An apple packaging process that occurs in an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000622
+:ClimOO_0000622 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/FOODON_00002473>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://purl.obolibrary.org/obo/FOODON_00002473> ,
+                                [ rdf:type owl:Class ;
+                                  owl:unionOf ( [ rdf:type owl:Class ;
+                                                  owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
+                                                                <https://www.w3id.org/sco#SCO_0000006>
+                                                              )
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                       owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
+                                                                                     <https://www.w3id.org/sco#SCO_0000006>
+                                                                                   )
+                                                                     ]
+                                                ]
+                                              )
+                                ] ;
+                rdfs:label "apple in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#comment> "We introduced this class for restricting the focus to apples that are produced and managed in an apple orchard of interest. Users can create specific subclasses corresponding to each FoodOn class as needed."@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "An apple that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000623
+:ClimOO_0000623 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://purl.obolibrary.org/obo/FOODON_03411245>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://purl.obolibrary.org/obo/FOODON_03411245> ,
+                                [ rdf:type owl:Class ;
+                                  owl:unionOf ( [ rdf:type owl:Class ;
+                                                  owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
+                                                                <https://www.w3id.org/sco#SCO_0000006>
+                                                              )
+                                                ]
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                       owl:unionOf ( <http://purl.obolibrary.org/obo/RO_0002577>
+                                                                                     <https://www.w3id.org/sco#SCO_0000006>
+                                                                                   )
+                                                                     ]
+                                                ]
+                                              )
+                                ] ;
+                rdfs:label "apple tree in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#comment> "We introduced this class for restricting the focus to apple trees that are part of an apple orchard of interest. Users can create specific subclasses corresponding to each FoodOn class as needed. We follow FoodOn representation, restricting the coverage to Malus domestica and pumila. Users can create additional classes following the NCBITaxon hierarchy. See http://purl.obolibrary.org/obo/NCBITaxon_3749 and subclasses."@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A Malus that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000624
+:ClimOO_0000624 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_1lRh7b> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                rdfs:label "plant fiber in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#comment> "We only specified the general “fiber” class for apple orchards. User can add correspoding subclasses needed."@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A plant fiber part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000625
+:ClimOO_0000625 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_6FT7zk>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_6FT7zk> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                rdfs:label "portion of wool in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A portion of wool that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000626
+:ClimOO_0000626 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_kxgJAL>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_kxgJAL> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                rdfs:label "portion of wood in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A portion of wood that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000627
+:ClimOO_0000627 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_swW1FC>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_swW1FC> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000246> ;
+                rdfs:label "portion of paper in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A portion of paper that is part of an apple orchard."@en .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000628
+:ClimOO_0000628 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_X9d8JM>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_X9d8JM> ,
+                                <https://w3id.org/climoo/climoo-plastico#ClimOO_0000244> ;
+                rdfs:label "portion of metal in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A portion of metal that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000629
+:ClimOO_0000629 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_aoSFxt>
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf <http://opendata.inrae.fr/PO2/Ontology/TransformON/c_aoSFxt> ,
+                                :ClimOO_0000628 ;
+                rdfs:label "portion of aluminium in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A portion of aluminium that is part of an apple orchard."@en .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000630
+:ClimOO_0000630 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000572
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000572 ;
+                rdfs:comment "We only specified the general “agriplastic product” class for apple orchards. Additional classes can be included as needed."@en ;
+                rdfs:label "agriplastic product in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "An agriplastic product that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000631
+:ClimOO_0000631 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000601
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000601 ;
+                rdfs:label "metallic object in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A metallic object that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000632
+:ClimOO_0000632 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000602
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000631 ;
+                rdfs:label "aluminium object in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "An aluminium object that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000633
+:ClimOO_0000633 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000605
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000635 ;
+                rdfs:label "cotton object in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A cotton object that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000634
+:ClimOO_0000634 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000603
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000603 ;
+                rdfs:label "paper object in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A paper object that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000635
+:ClimOO_0000635 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000600
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000600 ;
+                rdfs:label "fiber object in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A fiber object that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000636
+:ClimOO_0000636 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000570
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000570 ;
+                rdfs:label "packaging object in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A packaging object that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
+###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000637
+:ClimOO_0000637 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( :ClimOO_0000571
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty <http://purl.obolibrary.org/obo/BFO_0000176> ;
+                                                             owl:someValuesFrom :ClimOO_0000394
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf :ClimOO_0000636 ;
+                rdfs:label "apple packaging object in apple orchard"@en ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A apple packaging object that is part of an apple orchard."@en ;
+                <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/maturity> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/Released> .
+
+
 ###  https://w3id.org/climoo/climoo-sdc2#Plant_Growth
 <https://w3id.org/climoo/climoo-sdc2#Plant_Growth> rdfs:subClassOf :ClimOO_0000523 .
 
@@ -3463,18 +3515,32 @@ https://w3id.org/sumso#SuMSO_0000053;  https://journals.sagepub.com/doi/abs/10.3
  ] .
 
 
+###  https://w3id.org/iadopt/ont/Entity
+<https://w3id.org/iadopt/ont/Entity> rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000001> .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <https://w3id.org/iadopt/ont/Entity> ;
+   owl:annotatedProperty rdfs:subClassOf ;
+   owl:annotatedTarget <http://purl.obolibrary.org/obo/BFO_0000001> ;
+   rdfs:comment """ClimOO Ontology comment:
+I-ADOPT defines the class “entity” as “an object or process that has a role in an observation,” while BFO defines this class as “anything that exists or has existed or will exist.” I-ADOPT class presents a narrower coverage compared to the BFO class, resulting in mapping the first as a subclass of the other. We established this mapping after discussion with and approval from a TransformON designer and curator.
+https://github.com/bfo-ontology/BFO-2020
+https://i-adopt.github.io/ontology/index.html#/Entity"""@en
+ ] .
+
+
 #################################################################
 #    Individuals
 #################################################################
 
 ###  https://w3id.org/climoo/climoo-piccomela#ClimOO_0000609
-<https://w3id.org/climoo/climoo-piccomela#ClimOO_0000609> rdf:type owl:NamedIndividual ,
-                                                                   <https://www.w3id.org/sco#SCO_0000016> ;
-                                                          <http://purl.org/dc/terms/description> "This owl:NamedIndividual tracks the perspectives of the Laimburg Research Centre (LRC) on plastics and plastic products."@en ;
-                                                          rdfs:label "LRC perspective on plastics"@en ;
-                                                          rdfs:seeAlso "https://pthsta.it/climoo" ,
-                                                                       "https://www.laimburg.it/en/home" ;
-                                                          owl:versionInfo "2026-11-24" .
+:ClimOO_0000609 rdf:type owl:NamedIndividual ,
+                         <https://www.w3id.org/sco#SCO_0000016> ;
+                <http://purl.org/dc/terms/description> "This owl:NamedIndividual tracks the perspectives of the Laimburg Research Centre (LRC) on plastics and plastic products."@en ;
+                rdfs:label "LRC perspective on plastics"@en ;
+                rdfs:seeAlso "https://pthsta.it/climoo" ,
+                             "https://www.laimburg.it/en/home" ;
+                owl:versionInfo "2026-11-24" .
 
 
 #################################################################
